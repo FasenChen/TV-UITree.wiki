@@ -1,0 +1,202 @@
+{
+  "schema_version": "tv-visible/v1",
+  "mode": "visible",
+  "captured_at": "2026-10-09T15:01:44",
+  "screen": {
+    "width": 1920,
+    "height": 1080
+  },
+  "focus": {
+    "status": "found",
+    "path": "0/0/0/0/0/0/0/0/0/1/0/0/1"
+  },
+  "page": {
+    "nodes": [
+      {
+        "path": "0/0/0/0/0/0/0/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.android.tv.settings:id/decor_title",
+        "bounds": [
+          156,
+          128,
+          361,
+          204
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Settings"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/0/1/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "android:id/title",
+        "bounds": [
+          156,
+          278,
+          384,
+          308
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "GENERAL SETTINGS"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/0/1/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          90,
+          327,
+          822,
+          465
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": true,
+        "labels": [
+          "Channels & Inputs",
+          "Channels, external inputs"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/0/1/0/0/2",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          116,
+          484,
+          796,
+          612
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Display & Sound",
+          "Picture, screen, sound"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/0/1/0/0/3",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          116,
+          636,
+          796,
+          764
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Network & Internet",
+          "[已脱敏]"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/0/1/0/0/4",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          116,
+          788,
+          796,
+          916
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Accounts & Profiles"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/0/1/0/0/5",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          116,
+          940,
+          796,
+          1068
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Privacy"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/1/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.android.tv.settings:id/decor_title",
+        "bounds": [
+          1164,
+          128,
+          1615,
+          204
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Channels & Inputs"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/1/0/0/1/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          1124,
+          278,
+          1804,
+          398
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Channels"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/1/0/0/1/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          1124,
+          422,
+          1804,
+          542
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "External Inputs"
+        ]
+      }
+    ]
+  }
+}

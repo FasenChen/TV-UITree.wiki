@@ -1,0 +1,2115 @@
+{
+  "schema_version": "tv-observation/v1",
+  "mode": "observe",
+  "captured_at": "2026-10-09T15:02:11",
+  "device": {
+    "ro.product.manufacturer": "MK",
+    "ro.product.model": "R14G",
+    "ro.product.device": "R14G",
+    "ro.build.version.release": "16",
+    "ro.build.version.sdk": "36",
+    "ro.build.version.incremental": "26051814",
+    "ro.product.cpu.abilist": "armeabi-v7a,armeabi",
+    "ro.build.type": "userdebug"
+  },
+  "screen": {
+    "width": 1920,
+    "height": 1080,
+    "physical": [
+      3840,
+      2160
+    ],
+    "override": [
+      1920,
+      1080
+    ],
+    "density": 320
+  },
+  "window": {
+    "mCurrentFocus": "Window{a29b60a u0 com.realtek.slices/com.realtek.tv.settings.activity.PictureSetupActivity}",
+    "mFocusedApp": "ActivityRecord{236716634 u0 com.realtek.slices/com.realtek.tv.settings.activity.PictureSetupActivity t173}",
+    "component": "com.realtek.slices/com.realtek.tv.settings.activity.PictureSetupActivity"
+  },
+  "page": {
+    "package": "com.realtek.slices",
+    "node_count": 73,
+    "summary_node_count": 68,
+    "summary_truncated": false,
+    "nodes": [
+      {
+        "path": "0/0/0",
+        "source": "dumpsys",
+        "class": "android.view.ViewStub",
+        "resource_id": "android:id/action_mode_bar_stub",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1",
+        "source": "a11y",
+        "class": "android.widget.FrameLayout",
+        "resource_id": "android:id/content",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1280,
+          32,
+          1920,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 1
+      },
+      {
+        "path": "0/0/1/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Display & Picture"
+        ],
+        "resource_id": "com.realtek.slices:id/panel_setting_title",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1495,
+          64,
+          1704,
+          99
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Home"
+        ],
+        "resource_id": "com.realtek.slices:id/panel_setting_subtitle",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1569,
+          107,
+          1630,
+          134
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2",
+        "source": "a11y",
+        "class": "android.widget.FrameLayout",
+        "resource_id": "com.realtek.slices:id/preferences_fragment",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1328,
+          142,
+          1872,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 1
+      },
+      {
+        "path": "0/0/1/0/2/0",
+        "source": "a11y",
+        "class": "android.widget.FrameLayout",
+        "resource_id": "com.realtek.slices:id/settings_dialog_container",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1328,
+          142,
+          1872,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 1
+      },
+      {
+        "path": "0/0/1/0/2/0/0",
+        "source": "a11y",
+        "class": "android.widget.FrameLayout",
+        "resource_id": "com.realtek.slices:id/settings_preference_fragment_container",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1328,
+          142,
+          1872,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 1
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/0",
+        "source": "dumpsys",
+        "class": "android.widget.ProgressBar",
+        "resource_id": "app:id/tv_settings_progress_bar",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.slices:id/main_frame",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1328,
+          142,
+          1872,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/0",
+        "source": "dumpsys",
+        "class": "android.widget.FrameLayout",
+        "resource_id": "app:id/decor_title_container",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true,
+        "children_count": 1
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/0/0",
+        "source": "dumpsys",
+        "class": "android.widget.TextView",
+        "resource_id": "app:id/decor_title",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true,
+        "visible": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0",
+        "source": "a11y",
+        "class": "android.widget.FrameLayout",
+        "resource_id": "android:id/list_container",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1328,
+          142,
+          1872,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 1
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0",
+        "source": "a11y",
+        "class": "android.widget.GridView",
+        "resource_id": "com.realtek.slices:id/list",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1328,
+          142,
+          1872,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus",
+          "scroll"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 8
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/0",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "labels": [
+          "4.0"
+        ],
+        "package": "com.realtek.slices",
+        "bounds": [
+          1352,
+          152,
+          1848,
+          248
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.slices:id/picker_icon_title_container",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1376,
+          184,
+          1568,
+          216
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "android:id/icon",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1376,
+          184,
+          1408,
+          216
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Picture mode"
+        ],
+        "resource_id": "com.realtek.slices:id/widget_title",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1420,
+          185,
+          1568,
+          215
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.slices:id/picker_container",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1644,
+          184,
+          1824,
+          216
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.realtek.slices:id/picker_left_arrow",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1644,
+          188,
+          1668,
+          212
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/0/1/1",
+        "source": "a11y",
+        "class": "androidx.viewpager.widget.ViewPager",
+        "resource_id": "com.realtek.slices:id/picker_pager",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1672,
+          184,
+          1796,
+          216
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus",
+          "scroll"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 1
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/0/1/1/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "ECO"
+        ],
+        "package": "com.realtek.slices",
+        "bounds": [
+          1672,
+          184,
+          1796,
+          216
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/0/1/2",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.realtek.slices:id/picker_right_arrow",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1800,
+          188,
+          1824,
+          212
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/1",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "labels": [
+          "50.0"
+        ],
+        "package": "com.realtek.slices",
+        "bounds": [
+          1340,
+          265,
+          1860,
+          383
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": true,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.slices:id/seekbar_icon_title_container",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1365,
+          290,
+          1534,
+          324
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/1/0/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "android:id/icon",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1365,
+          290,
+          1398,
+          324
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/1/0/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Brightness"
+        ],
+        "resource_id": "android:id/title",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1411,
+          291,
+          1534,
+          323
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/1/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "50"
+        ],
+        "resource_id": "com.realtek.slices:id/seekbar_value",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1804,
+          290,
+          1835,
+          322
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/1/2",
+        "source": "a11y",
+        "class": "android.widget.SeekBar",
+        "labels": [
+          "50.0"
+        ],
+        "resource_id": "com.realtek.slices:id/seekbar",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1365,
+          337,
+          1835,
+          358
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/2",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "labels": [
+          "50.0"
+        ],
+        "package": "com.realtek.slices",
+        "bounds": [
+          1352,
+          400,
+          1848,
+          512
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/2/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.slices:id/seekbar_icon_title_container",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1376,
+          424,
+          1517,
+          456
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/2/0/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "android:id/icon",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1376,
+          424,
+          1408,
+          456
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/2/0/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Contrast"
+        ],
+        "resource_id": "android:id/title",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1420,
+          425,
+          1517,
+          455
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/2/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "50"
+        ],
+        "resource_id": "com.realtek.slices:id/seekbar_value",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1794,
+          424,
+          1824,
+          454
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/2/2",
+        "source": "a11y",
+        "class": "android.widget.SeekBar",
+        "labels": [
+          "50.0"
+        ],
+        "resource_id": "com.realtek.slices:id/seekbar",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1376,
+          468,
+          1824,
+          488
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/3",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "labels": [
+          "50.0"
+        ],
+        "package": "com.realtek.slices",
+        "bounds": [
+          1352,
+          532,
+          1848,
+          644
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/3/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.slices:id/seekbar_icon_title_container",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1376,
+          556,
+          1535,
+          588
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/3/0/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "android:id/icon",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1376,
+          556,
+          1408,
+          588
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/3/0/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Sharpness"
+        ],
+        "resource_id": "android:id/title",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1420,
+          557,
+          1535,
+          587
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/3/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "50"
+        ],
+        "resource_id": "com.realtek.slices:id/seekbar_value",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1794,
+          556,
+          1824,
+          586
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/3/2",
+        "source": "a11y",
+        "class": "android.widget.SeekBar",
+        "labels": [
+          "50.0"
+        ],
+        "resource_id": "com.realtek.slices:id/seekbar",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1376,
+          600,
+          1824,
+          620
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/4",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "labels": [
+          "50.0"
+        ],
+        "package": "com.realtek.slices",
+        "bounds": [
+          1352,
+          664,
+          1848,
+          776
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/4/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.slices:id/seekbar_icon_title_container",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1376,
+          688,
+          1533,
+          720
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/4/0/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "android:id/icon",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1376,
+          688,
+          1408,
+          720
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/4/0/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Saturation"
+        ],
+        "resource_id": "android:id/title",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1420,
+          689,
+          1533,
+          719
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/4/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "50"
+        ],
+        "resource_id": "com.realtek.slices:id/seekbar_value",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1794,
+          688,
+          1824,
+          718
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/4/2",
+        "source": "a11y",
+        "class": "android.widget.SeekBar",
+        "labels": [
+          "50.0"
+        ],
+        "resource_id": "com.realtek.slices:id/seekbar",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1376,
+          732,
+          1824,
+          752
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/5",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "labels": [
+          "50.0"
+        ],
+        "package": "com.realtek.slices",
+        "bounds": [
+          1352,
+          796,
+          1848,
+          908
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/5/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.slices:id/seekbar_icon_title_container",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1376,
+          820,
+          1465,
+          852
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/5/0/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "android:id/icon",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1376,
+          820,
+          1408,
+          852
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/5/0/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Hue"
+        ],
+        "resource_id": "android:id/title",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1420,
+          821,
+          1465,
+          851
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/5/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "50"
+        ],
+        "resource_id": "com.realtek.slices:id/seekbar_value",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1794,
+          820,
+          1824,
+          850
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/5/2",
+        "source": "a11y",
+        "class": "android.widget.SeekBar",
+        "labels": [
+          "50.0"
+        ],
+        "resource_id": "com.realtek.slices:id/seekbar",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1376,
+          864,
+          1824,
+          884
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/6",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "labels": [
+          "0.0"
+        ],
+        "package": "com.realtek.slices",
+        "bounds": [
+          1352,
+          928,
+          1848,
+          1024
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/6/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.slices:id/picker_icon_title_container",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1376,
+          960,
+          1625,
+          992
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/6/0/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "android:id/icon",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1376,
+          960,
+          1408,
+          992
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/6/0/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Color temperature"
+        ],
+        "resource_id": "com.realtek.slices:id/widget_title",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1420,
+          961,
+          1625,
+          991
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/6/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.slices:id/picker_container",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1644,
+          960,
+          1824,
+          992
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/6/1/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.realtek.slices:id/picker_left_arrow",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1644,
+          964,
+          1668,
+          988
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/6/1/1",
+        "source": "a11y",
+        "class": "androidx.viewpager.widget.ViewPager",
+        "resource_id": "com.realtek.slices:id/picker_pager",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1672,
+          960,
+          1796,
+          992
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus",
+          "scroll"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 1
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/6/1/1/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Standard"
+        ],
+        "package": "com.realtek.slices",
+        "bounds": [
+          1672,
+          960,
+          1796,
+          992
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/6/1/2",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.realtek.slices:id/picker_right_arrow",
+        "package": "com.realtek.slices",
+        "bounds": [
+          1800,
+          964,
+          1824,
+          988
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/7",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "labels": [
+          "80.0"
+        ],
+        "package": "com.realtek.slices",
+        "bounds": [
+          1352,
+          1044,
+          1848,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": false,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/7/0",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.ViewTinter$TintedLinearLayout",
+        "resource_id": "app:id/seekbar_icon_title_container",
+        "bounds": [
+          24,
+          24,
+          169,
+          56
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": false,
+        "visible": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/7/0/0",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.ViewTinter$TintedImageView",
+        "resource_id": "android:id/icon",
+        "bounds": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": false,
+        "visible": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/7/0/1",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.SmoothTextView",
+        "resource_id": "android:id/title",
+        "bounds": [
+          44,
+          1,
+          145,
+          31
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": false,
+        "visible": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/7/1",
+        "source": "dumpsys",
+        "class": "android.widget.SeekBar",
+        "resource_id": "app:id/seekbar",
+        "bounds": [
+          24,
+          68,
+          472,
+          88
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": false,
+        "visible": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/7/2",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.SmoothTextView",
+        "resource_id": "app:id/seekbar_value",
+        "bounds": [
+          443,
+          24,
+          472,
+          54
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": false,
+        "visible": true
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/1",
+        "source": "dumpsys",
+        "class": "android.widget.TextView",
+        "resource_id": "android:id/empty",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      }
+    ]
+  },
+  "focus": {
+    "status": "found",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "path": "0/0/1/0/2/0/0/0/1/1/0/0/1",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "labels": [
+          "50.0"
+        ],
+        "package": "com.realtek.slices",
+        "bounds": [
+          1340,
+          265,
+          1860,
+          383
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": true,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      }
+    ],
+    "node": {
+      "path": "0/0/1/0/2/0/0/0/1/1/0/0/1",
+      "source": "a11y",
+      "class": "android.view.ViewGroup",
+      "labels": [
+        "50.0"
+      ],
+      "package": "com.realtek.slices",
+      "bounds": [
+        1340,
+        265,
+        1860,
+        383
+      ],
+      "bounds_kind": "screen_reading",
+      "actions": [
+        "click",
+        "focus"
+      ],
+      "focused": true,
+      "selected": true,
+      "checked": false,
+      "enabled": true,
+      "visible_to_user": true,
+      "children_count": 3
+    },
+    "context": {
+      "ancestors": [
+        {
+          "path": "0",
+          "source": "a11y",
+          "class": "android.widget.FrameLayout",
+          "package": "com.realtek.slices",
+          "bounds": [
+            1280,
+            32,
+            1920,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 1
+        },
+        {
+          "path": "0/0",
+          "source": "a11y",
+          "class": "android.widget.LinearLayout",
+          "package": "com.realtek.slices",
+          "bounds": [
+            1280,
+            32,
+            1920,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 2
+        },
+        {
+          "path": "0/0/1",
+          "source": "a11y",
+          "class": "android.widget.FrameLayout",
+          "resource_id": "android:id/content",
+          "package": "com.realtek.slices",
+          "bounds": [
+            1280,
+            32,
+            1920,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 1
+        },
+        {
+          "path": "0/0/1/0",
+          "source": "a11y",
+          "class": "android.widget.LinearLayout",
+          "package": "com.realtek.slices",
+          "bounds": [
+            1328,
+            32,
+            1872,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 3
+        },
+        {
+          "path": "0/0/1/0/2",
+          "source": "a11y",
+          "class": "android.widget.FrameLayout",
+          "resource_id": "com.realtek.slices:id/preferences_fragment",
+          "package": "com.realtek.slices",
+          "bounds": [
+            1328,
+            142,
+            1872,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 1
+        },
+        {
+          "path": "0/0/1/0/2/0",
+          "source": "a11y",
+          "class": "android.widget.FrameLayout",
+          "resource_id": "com.realtek.slices:id/settings_dialog_container",
+          "package": "com.realtek.slices",
+          "bounds": [
+            1328,
+            142,
+            1872,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 1
+        },
+        {
+          "path": "0/0/1/0/2/0/0",
+          "source": "a11y",
+          "class": "android.widget.FrameLayout",
+          "resource_id": "com.realtek.slices:id/settings_preference_fragment_container",
+          "package": "com.realtek.slices",
+          "bounds": [
+            1328,
+            142,
+            1872,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 1
+        },
+        {
+          "path": "0/0/1/0/2/0/0/0",
+          "source": "a11y",
+          "class": "android.widget.RelativeLayout",
+          "package": "com.realtek.slices",
+          "bounds": [
+            1328,
+            142,
+            1872,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 2
+        },
+        {
+          "path": "0/0/1/0/2/0/0/0/1",
+          "source": "a11y",
+          "class": "android.widget.LinearLayout",
+          "resource_id": "com.realtek.slices:id/main_frame",
+          "package": "com.realtek.slices",
+          "bounds": [
+            1328,
+            142,
+            1872,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 2
+        },
+        {
+          "path": "0/0/1/0/2/0/0/0/1/1",
+          "source": "a11y",
+          "class": "android.widget.LinearLayout",
+          "package": "com.realtek.slices",
+          "bounds": [
+            1328,
+            142,
+            1872,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 2
+        },
+        {
+          "path": "0/0/1/0/2/0/0/0/1/1/0",
+          "source": "a11y",
+          "class": "android.widget.FrameLayout",
+          "resource_id": "android:id/list_container",
+          "package": "com.realtek.slices",
+          "bounds": [
+            1328,
+            142,
+            1872,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 1
+        },
+        {
+          "path": "0/0/1/0/2/0/0/0/1/1/0/0",
+          "source": "a11y",
+          "class": "android.widget.GridView",
+          "resource_id": "com.realtek.slices:id/list",
+          "package": "com.realtek.slices",
+          "bounds": [
+            1328,
+            142,
+            1872,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "focus",
+            "scroll"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 8
+        }
+      ],
+      "siblings": [
+        {
+          "path": "0/0/1/0/2/0/0/0/1/1/0/0/0",
+          "source": "a11y",
+          "class": "android.view.ViewGroup",
+          "labels": [
+            "4.0"
+          ],
+          "package": "com.realtek.slices",
+          "bounds": [
+            1352,
+            152,
+            1848,
+            248
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "click",
+            "focus"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 2
+        },
+        {
+          "path": "0/0/1/0/2/0/0/0/1/1/0/0/2",
+          "source": "a11y",
+          "class": "android.view.ViewGroup",
+          "labels": [
+            "50.0"
+          ],
+          "package": "com.realtek.slices",
+          "bounds": [
+            1352,
+            400,
+            1848,
+            512
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "click",
+            "focus"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 3
+        },
+        {
+          "path": "0/0/1/0/2/0/0/0/1/1/0/0/3",
+          "source": "a11y",
+          "class": "android.view.ViewGroup",
+          "labels": [
+            "50.0"
+          ],
+          "package": "com.realtek.slices",
+          "bounds": [
+            1352,
+            532,
+            1848,
+            644
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "click",
+            "focus"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 3
+        },
+        {
+          "path": "0/0/1/0/2/0/0/0/1/1/0/0/4",
+          "source": "a11y",
+          "class": "android.view.ViewGroup",
+          "labels": [
+            "50.0"
+          ],
+          "package": "com.realtek.slices",
+          "bounds": [
+            1352,
+            664,
+            1848,
+            776
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "click",
+            "focus"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 3
+        },
+        {
+          "path": "0/0/1/0/2/0/0/0/1/1/0/0/5",
+          "source": "a11y",
+          "class": "android.view.ViewGroup",
+          "labels": [
+            "50.0"
+          ],
+          "package": "com.realtek.slices",
+          "bounds": [
+            1352,
+            796,
+            1848,
+            908
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "click",
+            "focus"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 3
+        },
+        {
+          "path": "0/0/1/0/2/0/0/0/1/1/0/0/6",
+          "source": "a11y",
+          "class": "android.view.ViewGroup",
+          "labels": [
+            "0.0"
+          ],
+          "package": "com.realtek.slices",
+          "bounds": [
+            1352,
+            928,
+            1848,
+            1024
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "click",
+            "focus"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 2
+        },
+        {
+          "path": "0/0/1/0/2/0/0/0/1/1/0/0/7",
+          "source": "a11y",
+          "class": "android.view.ViewGroup",
+          "labels": [
+            "80.0"
+          ],
+          "package": "com.realtek.slices",
+          "bounds": [
+            1352,
+            1044,
+            1848,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "focus"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": false,
+          "visible_to_user": true,
+          "children_count": 3
+        }
+      ],
+      "children": [
+        {
+          "path": "0/0/1/0/2/0/0/0/1/1/0/0/1/0",
+          "source": "a11y",
+          "class": "android.widget.LinearLayout",
+          "resource_id": "com.realtek.slices:id/seekbar_icon_title_container",
+          "package": "com.realtek.slices",
+          "bounds": [
+            1365,
+            290,
+            1534,
+            324
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": true,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 2
+        },
+        {
+          "path": "0/0/1/0/2/0/0/0/1/1/0/0/1/1",
+          "source": "a11y",
+          "class": "android.widget.TextView",
+          "labels": [
+            "50"
+          ],
+          "resource_id": "com.realtek.slices:id/seekbar_value",
+          "package": "com.realtek.slices",
+          "bounds": [
+            1804,
+            290,
+            1835,
+            322
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": true,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true
+        },
+        {
+          "path": "0/0/1/0/2/0/0/0/1/1/0/0/1/2",
+          "source": "a11y",
+          "class": "android.widget.SeekBar",
+          "labels": [
+            "50.0"
+          ],
+          "resource_id": "com.realtek.slices:id/seekbar",
+          "package": "com.realtek.slices",
+          "bounds": [
+            1365,
+            337,
+            1835,
+            358
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": true,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "align_rules": {
+      "R0": "两侧各唯一根 → 同一窗口根",
+      "R1": "pred_visible_rect(view)==a11y bounds 且 res-id/class 谓词成立且双向候选唯一",
+      "R2": "两侧各自唯一 focused 且 class 谓词成立",
+      "R3": "父已配对时 a11y 子序列到 view 子序列的保序全注入解唯一才采用",
+      "predicate_resid": "view 侧 app:id/X 归一化为 <段包名>:id/X 后字符串相等（同为 None 也算）",
+      "predicate_class": "view 类名为框架类时要求与 a11y 类名完全相等；自定义类不要求（会被 a11y 替换）"
+    },
+    "align_stats": {
+      "a11y_nodes": 63,
+      "view_nodes": 76,
+      "paired": 36,
+      "by_reason": {
+        "root": 1,
+        "seq": 34,
+        "focus": 1
+      },
+      "geom_exact": 0,
+      "geom_clip": 0,
+      "geom_drift": 36,
+      "geom_na": 0,
+      "class_substituted": 26,
+      "a11y_unpaired": 27,
+      "view_unpaired": 30,
+      "dumpsys_only_inserted": 10,
+      "unexplained_visible_not_in_a11y": [],
+      "seq_refused": [
+        {
+          "view": "ViewPager",
+          "a11y": "ViewPager",
+          "why": "多解（歧义）"
+        },
+        {
+          "view": "SeekbarControlWidget",
+          "a11y": "ViewGroup",
+          "why": "无解"
+        },
+        {
+          "view": "SeekbarControlWidget",
+          "a11y": "ViewGroup",
+          "why": "无解"
+        },
+        {
+          "view": "SeekbarControlWidget",
+          "a11y": "ViewGroup",
+          "why": "无解"
+        },
+        {
+          "view": "SeekbarControlWidget",
+          "a11y": "ViewGroup",
+          "why": "无解"
+        },
+        {
+          "view": "SeekbarControlWidget",
+          "a11y": "ViewGroup",
+          "why": "无解"
+        },
+        {
+          "view": "ViewPager",
+          "a11y": "ViewPager",
+          "why": "多解（歧义）"
+        },
+        {
+          "view": "ViewPager",
+          "a11y": "ViewPager",
+          "why": "多解（歧义）"
+        },
+        {
+          "view": "SeekbarControlWidget",
+          "a11y": "ViewGroup",
+          "why": "无解"
+        },
+        {
+          "view": "SeekbarControlWidget",
+          "a11y": "ViewGroup",
+          "why": "无解"
+        },
+        {
+          "view": "SeekbarControlWidget",
+          "a11y": "ViewGroup",
+          "why": "无解"
+        },
+        {
+          "view": "SeekbarControlWidget",
+          "a11y": "ViewGroup",
+          "why": "无解"
+        },
+        {
+          "view": "SeekbarControlWidget",
+          "a11y": "ViewGroup",
+          "why": "无解"
+        },
+        {
+          "view": "ViewPager",
+          "a11y": "ViewPager",
+          "why": "多解（歧义）"
+        }
+      ],
+      "align_skipped": null,
+      "window_note": null
+    },
+    "source_consistency": {
+      "dumpsys_taken_twice": true,
+      "drift": false,
+      "detail": null,
+      "note": "两次 dumpsys 的 View 层次行一致（单调时钟字段已排除，不参与比较）"
+    },
+    "segment_match_note": null
+  },
+  "warnings": [],
+  "full_tree_available": true
+}

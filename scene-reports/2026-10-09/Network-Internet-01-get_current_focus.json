@@ -1,0 +1,20 @@
+{
+  "status": "found",
+  "node": {
+    "class": "android.widget.LinearLayout",
+    "package": "com.android.tv.settings",
+    "bounds": [
+      91,
+      543,
+      822,
+      681
+    ],
+    "bounds_kind": "screen_reading",
+    "source": "a11y",
+    "label": "[已脱敏]",
+    "summary": "Connected",
+    "related_text": [
+      "[已脱敏],Connected,Wifi signal full.,Secure network"
+    ]
+  }
+}

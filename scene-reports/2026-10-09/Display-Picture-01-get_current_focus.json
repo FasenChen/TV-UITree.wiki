@@ -1,0 +1,20 @@
+{
+  "status": "found",
+  "node": {
+    "class": "android.view.ViewGroup",
+    "package": "com.realtek.slices",
+    "bounds": [
+      1340,
+      265,
+      1860,
+      383
+    ],
+    "bounds_kind": "screen_reading",
+    "source": "a11y",
+    "label": "Brightness",
+    "related_text": [
+      "50.0",
+      "50"
+    ]
+  }
+}

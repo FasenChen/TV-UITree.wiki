@@ -1,0 +1,17 @@
+{
+  "status": "found",
+  "node": {
+    "class": "android.widget.LinearLayout",
+    "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+    "package": "com.google.android.apps.tv.launcherx",
+    "bounds": [
+      1349,
+      321,
+      1597,
+      431
+    ],
+    "bounds_kind": "screen_reading",
+    "source": "a11y",
+    "label": "Display"
+  }
+}

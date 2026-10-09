@@ -1,0 +1,188 @@
+{
+  "schema_version": "tv-visible/v1",
+  "mode": "visible",
+  "captured_at": "2026-10-09T14:59:53",
+  "screen": {
+    "width": 1920,
+    "height": 1080
+  },
+  "focus": {
+    "status": "found",
+    "path": "0/0/0/0/1/0/0/0/0/0"
+  },
+  "page": {
+    "nodes": [
+      {
+        "path": "0/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.google.android.tv.inputplayer:id/panel_setting_title",
+        "bounds": [
+          1561,
+          64,
+          1639,
+          99
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Inputs"
+        ]
+      },
+      {
+        "path": "0/0/0/0/1/0/0/0/0/0",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "bounds": [
+          1340,
+          114,
+          1860,
+          240
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": true,
+        "selected": true,
+        "labels": [
+          "Google TV",
+          "Home"
+        ]
+      },
+      {
+        "path": "0/0/0/0/1/0/0/0/0/1",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "bounds": [
+          1352,
+          257,
+          1848,
+          377
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "ANTENNA"
+        ]
+      },
+      {
+        "path": "0/0/0/0/1/0/0/0/0/2",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "bounds": [
+          1352,
+          397,
+          1848,
+          517
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "ATV"
+        ]
+      },
+      {
+        "path": "0/0/0/0/1/0/0/0/0/3",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "bounds": [
+          1352,
+          537,
+          1848,
+          657
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "CABLE"
+        ]
+      },
+      {
+        "path": "0/0/0/0/1/0/0/0/0/4",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "bounds": [
+          1352,
+          677,
+          1848,
+          797
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "SATELLITE"
+        ]
+      },
+      {
+        "path": "0/0/0/0/1/0/0/0/0/5",
+        "source": "a11y",
+        "class": "android.widget.FrameLayout",
+        "bounds": [
+          1328,
+          807,
+          1872,
+          831
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "enabled": false
+      },
+      {
+        "path": "0/0/0/0/1/0/0/0/0/6",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "bounds": [
+          1352,
+          841,
+          1848,
+          961
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "AV",
+          "No signal"
+        ]
+      },
+      {
+        "path": "0/0/0/0/1/0/0/0/0/7",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "bounds": [
+          1352,
+          981,
+          1848,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "HDMI1 (ARC/eARC)",
+          "No signal"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "schema_version": "tv-visible/v1",
+  "mode": "visible",
+  "captured_at": "2026-10-09T15:02:46",
+  "screen": {
+    "width": 1920,
+    "height": 1080
+  },
+  "focus": {
+    "status": "found",
+    "path": "0/0/0/0/0/0/0/0/0/1/0/0/2"
+  },
+  "page": {
+    "nodes": [
+      {
+        "path": "0/0/0/0/0/0/0/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.android.tv.settings:id/decor_title",
+        "bounds": [
+          156,
+          128,
+          621,
+          204
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Network & Internet"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/0/1/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          116,
+          278,
+          796,
+          398
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Wi-Fi"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/0/1/0/0/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.Switch",
+        "resource_id": "android:id/switch_widget",
+        "bounds": [
+          670,
+          309,
+          754,
+          367
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus",
+          "check"
+        ],
+        "checked": true
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/0/1/0/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "android:id/title",
+        "bounds": [
+          156,
+          494,
+          418,
+          524
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "AVAILABLE NETWORKS"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/0/1/0/0/2",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          91,
+          543,
+          822,
+          681
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": true,
+        "labels": [
+          "[已脱敏]",
+          "Connected"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/0/1/0/0/3",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          116,
+          700,
+          796,
+          828
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "[已脱敏]",
+          "Saved"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/0/1/0/0/4",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          116,
+          852,
+          796,
+          980
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "[已脱敏]",
+          "Not connected"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/0/1/0/0/5",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          116,
+          1004,
+          796,
+          1080
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "See all"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/1/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.android.tv.settings:id/decor_title",
+        "bounds": [
+          1164,
+          128,
+          1501,
+          204
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "[已脱敏]"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/1/0/0/1/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          1124,
+          278,
+          1804,
+          399
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Internet connection",
+          "Connected"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/1/0/0/1/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          1124,
+          423,
+          1804,
+          544
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "IP address",
+          "[已脱敏]"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/1/0/0/1/0/0/2",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          1124,
+          568,
+          1804,
+          689
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Device MAC address",
+          "[已脱敏]"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/1/0/0/1/0/0/3",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          1124,
+          713,
+          1804,
+          834
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Signal strength",
+          "Excellent"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/1/0/0/1/0/0/4",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          1124,
+          858,
+          1804,
+          979
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Proxy settings",
+          "None"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/1/0/0/1/0/0/5",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          1124,
+          1003,
+          1804,
+          1080
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "IP settings",
+          "DHCP"
+        ]
+      }
+    ]
+  }
+}

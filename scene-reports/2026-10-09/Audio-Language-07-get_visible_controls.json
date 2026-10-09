@@ -1,0 +1,72 @@
+{
+  "schema_version": "tv-visible/v1",
+  "mode": "visible",
+  "captured_at": "2026-10-09T15:07:13",
+  "screen": {
+    "width": 1920,
+    "height": 1080
+  },
+  "focus": {
+    "status": "found",
+    "path": "0/1/0/0/1/0/0"
+  },
+  "page": {
+    "nodes": [
+      {
+        "path": "0/1/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/side_panel_title",
+        "bounds": [
+          1200,
+          54,
+          1920,
+          119
+        ],
+        "bounds_kind": "screen_reading",
+        "selected": true,
+        "labels": [
+          "Audio Language"
+        ]
+      },
+      {
+        "path": "0/1/0/0/1/0/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          1200,
+          174,
+          1920,
+          270
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": true,
+        "labels": [
+          "English (Stereo)"
+        ]
+      },
+      {
+        "path": "0/1/0/0/1/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.RadioButton",
+        "resource_id": "com.realtek.tv:id/radio_button",
+        "bounds": [
+          1264,
+          174,
+          1376,
+          270
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus",
+          "check"
+        ],
+        "checked": true
+      }
+    ]
+  }
+}

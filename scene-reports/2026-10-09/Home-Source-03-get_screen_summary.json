@@ -1,0 +1,1826 @@
+{
+  "schema_version": "tv-observation/v1",
+  "mode": "observe",
+  "captured_at": "2026-10-09T14:59:49",
+  "device": {
+    "ro.product.manufacturer": "MK",
+    "ro.product.model": "R14G",
+    "ro.product.device": "R14G",
+    "ro.build.version.release": "16",
+    "ro.build.version.sdk": "36",
+    "ro.build.version.incremental": "26051814",
+    "ro.product.cpu.abilist": "armeabi-v7a,armeabi",
+    "ro.build.type": "userdebug"
+  },
+  "screen": {
+    "width": 1920,
+    "height": 1080,
+    "physical": [
+      3840,
+      2160
+    ],
+    "override": [
+      1920,
+      1080
+    ],
+    "density": 320
+  },
+  "window": {
+    "mCurrentFocus": "Window{df01d79 u0 com.google.android.tv.inputplayer/com.google.android.tv.inputplayer.switcher.SelectInputActivity}",
+    "mFocusedApp": "ActivityRecord{183091482 u0 com.google.android.tv.inputplayer/.switcher.SelectInputActivity t170}",
+    "component": "com.google.android.tv.inputplayer/com.google.android.tv.inputplayer.switcher.SelectInputActivity"
+  },
+  "page": {
+    "package": "com.google.android.tv.inputplayer",
+    "node_count": 72,
+    "summary_node_count": 68,
+    "summary_truncated": false,
+    "nodes": [
+      {
+        "path": "0/0/0",
+        "source": "dumpsys",
+        "class": "android.view.ViewStub",
+        "resource_id": "android:id/action_mode_bar_stub",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1",
+        "source": "a11y",
+        "class": "android.widget.FrameLayout",
+        "resource_id": "android:id/content",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1280,
+          32,
+          1920,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 1
+      },
+      {
+        "path": "0/0/1/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Inputs"
+        ],
+        "resource_id": "com.google.android.tv.inputplayer:id/panel_setting_title",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1561,
+          64,
+          1639,
+          99
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/1",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.SmoothTextView",
+        "resource_id": "app:id/panel_setting_subtitle",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1/0/2",
+        "source": "a11y",
+        "class": "android.widget.FrameLayout",
+        "resource_id": "com.google.android.tv.inputplayer:id/preferences_fragment",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1328,
+          107,
+          1872,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 1
+      },
+      {
+        "path": "0/0/1/0/2/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.tv.inputplayer:id/main_frame",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1328,
+          107,
+          1872,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/0",
+        "source": "dumpsys",
+        "class": "android.widget.FrameLayout",
+        "resource_id": "app:id/decor_title_container",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true,
+        "children_count": 1
+      },
+      {
+        "path": "0/0/1/0/2/0/0/0",
+        "source": "dumpsys",
+        "class": "android.widget.TextView",
+        "resource_id": "app:id/decor_title",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true,
+        "visible": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.FrameLayout",
+        "resource_id": "android:id/list_container",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1328,
+          107,
+          1872,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 1
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0",
+        "source": "a11y",
+        "class": "android.widget.GridView",
+        "resource_id": "com.google.android.tv.inputplayer:id/list",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1328,
+          107,
+          1872,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus",
+          "scroll"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 8
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/0",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1340,
+          114,
+          1860,
+          240
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": true,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_icon_text_container",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1365,
+          143,
+          1758,
+          211
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "android:id/icon",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1365,
+          143,
+          1432,
+          211
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_text_container",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1457,
+          143,
+          1758,
+          211
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/0/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Google TV"
+        ],
+        "resource_id": "android:id/title",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1457,
+          143,
+          1580,
+          175
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/0/0/1/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Home"
+        ],
+        "resource_id": "android:id/summary",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1457,
+          179,
+          1528,
+          211
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_widget_activated_indicator",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1785,
+          152,
+          1835,
+          202
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/0/2",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.ViewTinter$TintedImageView",
+        "resource_id": "app:id/input_widget_lock_indicator",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/1",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1352,
+          257,
+          1848,
+          377
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_icon_text_container",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1376,
+          285,
+          1750,
+          349
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/1/0/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "android:id/icon",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1376,
+          285,
+          1440,
+          349
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/1/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_text_container",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1464,
+          302,
+          1750,
+          332
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/1/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "ANTENNA"
+        ],
+        "resource_id": "android:id/title",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1464,
+          302,
+          1575,
+          332
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/1/0/1/1",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.SmoothTextView",
+        "resource_id": "android:id/summary",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/1/1",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_widget_activated_indicator",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1776,
+          293,
+          1824,
+          341
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/1/2",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.ViewTinter$TintedImageView",
+        "resource_id": "app:id/input_widget_lock_indicator",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/2",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1352,
+          397,
+          1848,
+          517
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/2/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_icon_text_container",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1376,
+          425,
+          1750,
+          489
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/2/0/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "android:id/icon",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1376,
+          425,
+          1440,
+          489
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/2/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_text_container",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1464,
+          442,
+          1750,
+          472
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/2/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "ATV"
+        ],
+        "resource_id": "android:id/title",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1464,
+          442,
+          1508,
+          472
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/2/0/1/1",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.SmoothTextView",
+        "resource_id": "android:id/summary",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/2/1",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_widget_activated_indicator",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1776,
+          433,
+          1824,
+          481
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/2/2",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.ViewTinter$TintedImageView",
+        "resource_id": "app:id/input_widget_lock_indicator",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/3",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1352,
+          537,
+          1848,
+          657
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/3/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_icon_text_container",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1376,
+          565,
+          1750,
+          629
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/3/0/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "android:id/icon",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1376,
+          565,
+          1440,
+          629
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/3/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_text_container",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1464,
+          582,
+          1750,
+          612
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/3/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "CABLE"
+        ],
+        "resource_id": "android:id/title",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1464,
+          582,
+          1539,
+          612
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/3/0/1/1",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.SmoothTextView",
+        "resource_id": "android:id/summary",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/3/1",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_widget_activated_indicator",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1776,
+          573,
+          1824,
+          621
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/3/2",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.ViewTinter$TintedImageView",
+        "resource_id": "app:id/input_widget_lock_indicator",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/4",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1352,
+          677,
+          1848,
+          797
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/4/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_icon_text_container",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1376,
+          705,
+          1750,
+          769
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/4/0/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "android:id/icon",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1376,
+          705,
+          1440,
+          769
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/4/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_text_container",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1464,
+          722,
+          1750,
+          752
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/4/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "SATELLITE"
+        ],
+        "resource_id": "android:id/title",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1464,
+          722,
+          1576,
+          752
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/4/0/1/1",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.SmoothTextView",
+        "resource_id": "android:id/summary",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/4/1",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_widget_activated_indicator",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1776,
+          713,
+          1824,
+          761
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/4/2",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.ViewTinter$TintedImageView",
+        "resource_id": "app:id/input_widget_lock_indicator",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/5",
+        "source": "a11y",
+        "class": "android.widget.FrameLayout",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1328,
+          807,
+          1872,
+          831
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": false,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/6",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1352,
+          841,
+          1848,
+          961
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/6/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_icon_text_container",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1376,
+          869,
+          1750,
+          933
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/6/0/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "android:id/icon",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1376,
+          869,
+          1440,
+          933
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/6/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_text_container",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1464,
+          869,
+          1750,
+          933
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/6/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "AV"
+        ],
+        "resource_id": "android:id/title",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1464,
+          869,
+          1494,
+          899
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/6/0/1/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "No signal"
+        ],
+        "resource_id": "android:id/summary",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1464,
+          903,
+          1565,
+          933
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/6/1",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.ViewTinter$TintedImageView",
+        "resource_id": "app:id/input_widget_activated_indicator",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/6/2",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.ViewTinter$TintedImageView",
+        "resource_id": "app:id/input_widget_lock_indicator",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/7",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1352,
+          981,
+          1848,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/7/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_icon_text_container",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1376,
+          1009,
+          1750,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/7/0/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "android:id/icon",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1376,
+          1009,
+          1440,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/7/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.tv.inputplayer:id/input_text_container",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1464,
+          1009,
+          1750,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/7/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "HDMI1 (ARC/eARC)"
+        ],
+        "resource_id": "android:id/title",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1464,
+          1009,
+          1675,
+          1039
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/7/0/1/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "No signal"
+        ],
+        "resource_id": "android:id/summary",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1464,
+          1043,
+          1565,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/7/1",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.ViewTinter$TintedImageView",
+        "resource_id": "app:id/input_widget_activated_indicator",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/0/0/7/2",
+        "source": "dumpsys",
+        "class": "com.google.android.tv.tvpanelframework.ViewTinter$TintedImageView",
+        "resource_id": "app:id/input_widget_lock_indicator",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      },
+      {
+        "path": "0/0/1/0/2/0/1/1",
+        "source": "dumpsys",
+        "class": "android.widget.TextView",
+        "resource_id": "android:id/empty",
+        "bounds": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bounds_kind": "local_reading",
+        "enabled": true
+      }
+    ]
+  },
+  "focus": {
+    "status": "found",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "path": "0/0/1/0/2/0/1/0/0/0",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "package": "com.google.android.tv.inputplayer",
+        "bounds": [
+          1340,
+          114,
+          1860,
+          240
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": true,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      }
+    ],
+    "node": {
+      "path": "0/0/1/0/2/0/1/0/0/0",
+      "source": "a11y",
+      "class": "android.view.ViewGroup",
+      "package": "com.google.android.tv.inputplayer",
+      "bounds": [
+        1340,
+        114,
+        1860,
+        240
+      ],
+      "bounds_kind": "screen_reading",
+      "actions": [
+        "click",
+        "focus"
+      ],
+      "focused": true,
+      "selected": true,
+      "checked": false,
+      "enabled": true,
+      "visible_to_user": true,
+      "children_count": 3
+    },
+    "context": {
+      "ancestors": [
+        {
+          "path": "0",
+          "source": "a11y",
+          "class": "android.widget.FrameLayout",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1280,
+            32,
+            1920,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 1
+        },
+        {
+          "path": "0/0",
+          "source": "a11y",
+          "class": "android.widget.LinearLayout",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1280,
+            32,
+            1920,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 2
+        },
+        {
+          "path": "0/0/1",
+          "source": "a11y",
+          "class": "android.widget.FrameLayout",
+          "resource_id": "android:id/content",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1280,
+            32,
+            1920,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 1
+        },
+        {
+          "path": "0/0/1/0",
+          "source": "a11y",
+          "class": "android.widget.LinearLayout",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1328,
+            32,
+            1872,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 3
+        },
+        {
+          "path": "0/0/1/0/2",
+          "source": "a11y",
+          "class": "android.widget.FrameLayout",
+          "resource_id": "com.google.android.tv.inputplayer:id/preferences_fragment",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1328,
+            107,
+            1872,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 1
+        },
+        {
+          "path": "0/0/1/0/2/0",
+          "source": "a11y",
+          "class": "android.widget.LinearLayout",
+          "resource_id": "com.google.android.tv.inputplayer:id/main_frame",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1328,
+            107,
+            1872,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 2
+        },
+        {
+          "path": "0/0/1/0/2/0/1",
+          "source": "a11y",
+          "class": "android.widget.LinearLayout",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1328,
+            107,
+            1872,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 2
+        },
+        {
+          "path": "0/0/1/0/2/0/1/0",
+          "source": "a11y",
+          "class": "android.widget.FrameLayout",
+          "resource_id": "android:id/list_container",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1328,
+            107,
+            1872,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 1
+        },
+        {
+          "path": "0/0/1/0/2/0/1/0/0",
+          "source": "a11y",
+          "class": "android.widget.GridView",
+          "resource_id": "com.google.android.tv.inputplayer:id/list",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1328,
+            107,
+            1872,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "focus",
+            "scroll"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 8
+        }
+      ],
+      "siblings": [
+        {
+          "path": "0/0/1/0/2/0/1/0/0/1",
+          "source": "a11y",
+          "class": "android.view.ViewGroup",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1352,
+            257,
+            1848,
+            377
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "click",
+            "focus"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 3
+        },
+        {
+          "path": "0/0/1/0/2/0/1/0/0/2",
+          "source": "a11y",
+          "class": "android.view.ViewGroup",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1352,
+            397,
+            1848,
+            517
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "click",
+            "focus"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 3
+        },
+        {
+          "path": "0/0/1/0/2/0/1/0/0/3",
+          "source": "a11y",
+          "class": "android.view.ViewGroup",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1352,
+            537,
+            1848,
+            657
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "click",
+            "focus"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 3
+        },
+        {
+          "path": "0/0/1/0/2/0/1/0/0/4",
+          "source": "a11y",
+          "class": "android.view.ViewGroup",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1352,
+            677,
+            1848,
+            797
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "click",
+            "focus"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 3
+        },
+        {
+          "path": "0/0/1/0/2/0/1/0/0/5",
+          "source": "a11y",
+          "class": "android.widget.FrameLayout",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1328,
+            807,
+            1872,
+            831
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "click",
+            "focus"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": false,
+          "visible_to_user": true
+        },
+        {
+          "path": "0/0/1/0/2/0/1/0/0/6",
+          "source": "a11y",
+          "class": "android.view.ViewGroup",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1352,
+            841,
+            1848,
+            961
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "click",
+            "focus"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 3
+        },
+        {
+          "path": "0/0/1/0/2/0/1/0/0/7",
+          "source": "a11y",
+          "class": "android.view.ViewGroup",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1352,
+            981,
+            1848,
+            1048
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "click",
+            "focus"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 3
+        }
+      ],
+      "children": [
+        {
+          "path": "0/0/1/0/2/0/1/0/0/0/0",
+          "source": "a11y",
+          "class": "android.widget.LinearLayout",
+          "resource_id": "com.google.android.tv.inputplayer:id/input_icon_text_container",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1365,
+            143,
+            1758,
+            211
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": true,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 2
+        },
+        {
+          "path": "0/0/1/0/2/0/1/0/0/0/1",
+          "source": "a11y",
+          "class": "android.widget.ImageView",
+          "resource_id": "com.google.android.tv.inputplayer:id/input_widget_activated_indicator",
+          "package": "com.google.android.tv.inputplayer",
+          "bounds": [
+            1785,
+            152,
+            1835,
+            202
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": true,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true
+        },
+        {
+          "path": "0/0/1/0/2/0/1/0/0/0/2",
+          "source": "dumpsys",
+          "class": "com.google.android.tv.tvpanelframework.ViewTinter$TintedImageView",
+          "resource_id": "app:id/input_widget_lock_indicator",
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "bounds_kind": "local_reading",
+          "enabled": true
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "align_rules": {
+      "R0": "两侧各唯一根 → 同一窗口根",
+      "R1": "pred_visible_rect(view)==a11y bounds 且 res-id/class 谓词成立且双向候选唯一",
+      "R2": "两侧各自唯一 focused 且 class 谓词成立",
+      "R3": "父已配对时 a11y 子序列到 view 子序列的保序全注入解唯一才采用",
+      "predicate_resid": "view 侧 app:id/X 归一化为 <段包名>:id/X 后字符串相等（同为 None 也算）",
+      "predicate_class": "view 类名为框架类时要求与 a11y 类名完全相等；自定义类不要求（会被 a11y 替换）"
+    },
+    "align_stats": {
+      "a11y_nodes": 54,
+      "view_nodes": 72,
+      "paired": 54,
+      "by_reason": {
+        "root": 1,
+        "seq": 52,
+        "focus": 1
+      },
+      "geom_exact": 0,
+      "geom_clip": 0,
+      "geom_drift": 54,
+      "geom_na": 0,
+      "class_substituted": 46,
+      "a11y_unpaired": 0,
+      "view_unpaired": 0,
+      "dumpsys_only_inserted": 18,
+      "unexplained_visible_not_in_a11y": [],
+      "seq_refused": [],
+      "align_skipped": null,
+      "window_note": null
+    },
+    "source_consistency": {
+      "dumpsys_taken_twice": true,
+      "drift": false,
+      "detail": null,
+      "note": "两次 dumpsys 的 View 层次行一致（单调时钟字段已排除，不参与比较）"
+    },
+    "segment_match_note": null
+  },
+  "warnings": [],
+  "full_tree_available": true
+}

@@ -1,0 +1,20 @@
+{
+  "status": "found",
+  "node": {
+    "class": "android.widget.SeekBar",
+    "resource_id": "com.realtek.dtv:id/list_item",
+    "package": "com.realtek.dtv",
+    "bounds": [
+      460,
+      162,
+      1460,
+      224
+    ],
+    "bounds_kind": "screen_reading",
+    "source": "a11y",
+    "label": "Channel Number",
+    "related_text": [
+      "21..."
+    ]
+  }
+}

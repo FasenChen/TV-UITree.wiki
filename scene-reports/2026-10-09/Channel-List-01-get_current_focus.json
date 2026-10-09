@@ -1,0 +1,21 @@
+{
+  "status": "found",
+  "node": {
+    "class": "android.widget.LinearLayout",
+    "resource_id": "com.realtek.tv:id/channel_list_item",
+    "package": "com.realtek.tv",
+    "bounds": [
+      300,
+      100,
+      700,
+      200
+    ],
+    "bounds_kind": "screen_reading",
+    "source": "a11y",
+    "label": "800",
+    "related_text": [
+      "D",
+      "Dolby Labs Test Stream"
+    ]
+  }
+}

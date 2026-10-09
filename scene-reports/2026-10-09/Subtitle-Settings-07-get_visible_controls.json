@@ -1,0 +1,164 @@
+{
+  "schema_version": "tv-visible/v1",
+  "mode": "visible",
+  "captured_at": "2026-10-09T15:06:42",
+  "screen": {
+    "width": 1920,
+    "height": 1080
+  },
+  "focus": {
+    "status": "found",
+    "path": "0/1/0/0/1/0/1"
+  },
+  "page": {
+    "nodes": [
+      {
+        "path": "0/1/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/side_panel_title",
+        "bounds": [
+          1200,
+          54,
+          1920,
+          119
+        ],
+        "bounds_kind": "screen_reading",
+        "selected": true,
+        "labels": [
+          "Subtitle Settings"
+        ]
+      },
+      {
+        "path": "0/1/0/0/1/0/0",
+        "source": "a11y",
+        "class": "android.widget.RelativeLayout",
+        "bounds": [
+          1200,
+          174,
+          1920,
+          270
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click"
+        ],
+        "labels": [
+          "Subtitle Setting"
+        ]
+      },
+      {
+        "path": "0/1/0/0/1/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          1200,
+          270,
+          1920,
+          366
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": true,
+        "labels": [
+          "Off"
+        ]
+      },
+      {
+        "path": "0/1/0/0/1/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.RadioButton",
+        "resource_id": "com.realtek.tv:id/radio_button",
+        "bounds": [
+          1264,
+          270,
+          1376,
+          366
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus",
+          "check"
+        ],
+        "checked": true
+      },
+      {
+        "path": "0/1/0/0/1/0/2",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          1200,
+          366,
+          1920,
+          462
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Basic"
+        ]
+      },
+      {
+        "path": "0/1/0/0/1/0/2/0",
+        "source": "a11y",
+        "class": "android.widget.RadioButton",
+        "resource_id": "com.realtek.tv:id/radio_button",
+        "bounds": [
+          1264,
+          366,
+          1376,
+          462
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus",
+          "check"
+        ],
+        "checked": false
+      },
+      {
+        "path": "0/1/0/0/1/0/3",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "bounds": [
+          1200,
+          462,
+          1920,
+          558
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Hearing Impaired"
+        ]
+      },
+      {
+        "path": "0/1/0/0/1/0/3/0",
+        "source": "a11y",
+        "class": "android.widget.RadioButton",
+        "resource_id": "com.realtek.tv:id/radio_button",
+        "bounds": [
+          1264,
+          462,
+          1376,
+          558
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus",
+          "check"
+        ],
+        "checked": false
+      }
+    ]
+  }
+}

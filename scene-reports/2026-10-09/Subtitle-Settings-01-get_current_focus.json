@@ -1,0 +1,16 @@
+{
+  "status": "found",
+  "node": {
+    "class": "android.widget.LinearLayout",
+    "package": "com.realtek.tv",
+    "bounds": [
+      1200,
+      270,
+      1920,
+      366
+    ],
+    "bounds_kind": "screen_reading",
+    "source": "a11y",
+    "label": "Off"
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "schema_version": "tv-visible/v1",
+  "mode": "visible",
+  "captured_at": "2026-10-09T15:02:15",
+  "screen": {
+    "width": 1920,
+    "height": 1080
+  },
+  "focus": {
+    "status": "found",
+    "path": "0/0/0/0/2/0/0/0/0/0/0/0/1"
+  },
+  "page": {
+    "nodes": [
+      {
+        "path": "0/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.slices:id/panel_setting_title",
+        "bounds": [
+          1495,
+          64,
+          1704,
+          99
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Display & Picture"
+        ]
+      },
+      {
+        "path": "0/0/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.slices:id/panel_setting_subtitle",
+        "bounds": [
+          1569,
+          107,
+          1630,
+          134
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Home"
+        ]
+      },
+      {
+        "path": "0/0/0/0/2/0/0/0/0/0/0/0/0",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "bounds": [
+          1352,
+          152,
+          1848,
+          248
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "4.0",
+          "Picture mode"
+        ]
+      },
+      {
+        "path": "0/0/0/0/2/0/0/0/0/0/0/0/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.realtek.slices:id/picker_left_arrow",
+        "bounds": [
+          1644,
+          188,
+          1668,
+          212
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ]
+      },
+      {
+        "path": "0/0/0/0/2/0/0/0/0/0/0/0/0/1/1",
+        "source": "a11y",
+        "class": "androidx.viewpager.widget.ViewPager",
+        "resource_id": "com.realtek.slices:id/picker_pager",
+        "bounds": [
+          1672,
+          184,
+          1796,
+          216
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus",
+          "scroll"
+        ],
+        "labels": [
+          "ECO"
+        ]
+      },
+      {
+        "path": "0/0/0/0/2/0/0/0/0/0/0/0/0/1/2",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.realtek.slices:id/picker_right_arrow",
+        "bounds": [
+          1800,
+          188,
+          1824,
+          212
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ]
+      },
+      {
+        "path": "0/0/0/0/2/0/0/0/0/0/0/0/1",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "bounds": [
+          1340,
+          265,
+          1860,
+          383
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": true,
+        "selected": true,
+        "labels": [
+          "50.0",
+          "Brightness",
+          "50"
+        ]
+      },
+      {
+        "path": "0/0/0/0/2/0/0/0/0/0/0/0/2",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "bounds": [
+          1352,
+          400,
+          1848,
+          512
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "50.0",
+          "Contrast",
+          "50"
+        ]
+      },
+      {
+        "path": "0/0/0/0/2/0/0/0/0/0/0/0/3",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "bounds": [
+          1352,
+          532,
+          1848,
+          644
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "50.0",
+          "Sharpness",
+          "50"
+        ]
+      },
+      {
+        "path": "0/0/0/0/2/0/0/0/0/0/0/0/4",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "bounds": [
+          1352,
+          664,
+          1848,
+          776
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "50.0",
+          "Saturation",
+          "50"
+        ]
+      },
+      {
+        "path": "0/0/0/0/2/0/0/0/0/0/0/0/5",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "bounds": [
+          1352,
+          796,
+          1848,
+          908
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "50.0",
+          "Hue",
+          "50"
+        ]
+      },
+      {
+        "path": "0/0/0/0/2/0/0/0/0/0/0/0/6",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "bounds": [
+          1352,
+          928,
+          1848,
+          1024
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "0.0",
+          "Color temperature"
+        ]
+      },
+      {
+        "path": "0/0/0/0/2/0/0/0/0/0/0/0/6/1/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.realtek.slices:id/picker_left_arrow",
+        "bounds": [
+          1644,
+          964,
+          1668,
+          988
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ]
+      },
+      {
+        "path": "0/0/0/0/2/0/0/0/0/0/0/0/6/1/1",
+        "source": "a11y",
+        "class": "androidx.viewpager.widget.ViewPager",
+        "resource_id": "com.realtek.slices:id/picker_pager",
+        "bounds": [
+          1672,
+          960,
+          1796,
+          992
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus",
+          "scroll"
+        ],
+        "labels": [
+          "Standard"
+        ]
+      },
+      {
+        "path": "0/0/0/0/2/0/0/0/0/0/0/0/6/1/2",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.realtek.slices:id/picker_right_arrow",
+        "bounds": [
+          1800,
+          964,
+          1824,
+          988
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ]
+      },
+      {
+        "path": "0/0/0/0/2/0/0/0/0/0/0/0/7",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "bounds": [
+          1352,
+          1044,
+          1848,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus"
+        ],
+        "enabled": false,
+        "labels": [
+          "80.0"
+        ]
+      }
+    ]
+  }
+}

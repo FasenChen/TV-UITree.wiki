@@ -1,0 +1,265 @@
+{
+  "schema_version": "tv-visible/v1",
+  "mode": "visible",
+  "captured_at": "2026-10-09T15:04:54",
+  "screen": {
+    "width": 1920,
+    "height": 1080
+  },
+  "focus": {
+    "status": "found",
+    "path": "0/1/0/0/0/0"
+  },
+  "page": {
+    "nodes": [
+      {
+        "path": "0/1/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/program_genre_item_text",
+        "bounds": [
+          107,
+          286,
+          460,
+          382
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus"
+        ],
+        "focused": true,
+        "selected": true,
+        "labels": [
+          "All channels"
+        ]
+      },
+      {
+        "path": "0/1/0/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/program_guide_navigation_info",
+        "bounds": [
+          48,
+          969,
+          460,
+          1080
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Press right or down key to start."
+        ]
+      },
+      {
+        "path": "0/1/1/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/program_guide_title",
+        "bounds": [
+          496,
+          28,
+          684,
+          71
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Program Guide"
+        ]
+      },
+      {
+        "path": "0/1/1/0/0/1/0/2/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/time",
+        "bounds": [
+          836,
+          98,
+          1132,
+          178
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "3:30 PM"
+        ]
+      },
+      {
+        "path": "0/1/1/0/0/1/0/2/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/time",
+        "bounds": [
+          1132,
+          98,
+          1516,
+          178
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "4:00 PM"
+        ]
+      },
+      {
+        "path": "0/1/1/0/0/1/0/2/2",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/time",
+        "bounds": [
+          1516,
+          98,
+          1900,
+          178
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "4:30 PM"
+        ]
+      },
+      {
+        "path": "0/1/1/0/0/1/0/2/3",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/time",
+        "bounds": [
+          1900,
+          98,
+          1920,
+          178
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "5:00 PM"
+        ]
+      },
+      {
+        "path": "0/1/1/0/0/1/1/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/channel_number",
+        "bounds": [
+          564,
+          178,
+          732,
+          306
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "800"
+        ]
+      },
+      {
+        "path": "0/1/1/0/0/1/1/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/channel_name",
+        "bounds": [
+          732,
+          178,
+          908,
+          566
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Dolby Labs Test Stream"
+        ]
+      },
+      {
+        "path": "0/1/1/0/0/1/1/0/1/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "bounds": [
+          940,
+          178,
+          1920,
+          306
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "No event information"
+        ]
+      },
+      {
+        "path": "0/1/1/0/0/1/1/0/1/1/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/title",
+        "bounds": [
+          972,
+          336,
+          1237,
+          379
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "No event information"
+        ]
+      },
+      {
+        "path": "0/1/1/0/0/2/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/program_guide_previous_day",
+        "bounds": [
+          554,
+          1031,
+          698,
+          1069
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Previous Day"
+        ]
+      },
+      {
+        "path": "0/1/1/0/0/2/3",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/program_guide_next_day",
+        "bounds": [
+          806,
+          1031,
+          903,
+          1069
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Next Day"
+        ]
+      },
+      {
+        "path": "0/1/1/0/0/2/5",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/program_guide_add_favorite",
+        "bounds": [
+          1011,
+          1031,
+          1189,
+          1069
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Add to Favorites"
+        ]
+      },
+      {
+        "path": "0/1/1/0/0/2/7",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/program_guide_remove_favorite",
+        "bounds": [
+          1297,
+          1031,
+          1550,
+          1069
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Remove from Favorites"
+        ]
+      }
+    ]
+  }
+}

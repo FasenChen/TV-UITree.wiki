@@ -1,0 +1,17 @@
+{
+  "status": "found",
+  "node": {
+    "class": "android.view.ViewGroup",
+    "package": "com.google.android.tv.inputplayer",
+    "bounds": [
+      1340,
+      114,
+      1860,
+      240
+    ],
+    "bounds_kind": "screen_reading",
+    "source": "a11y",
+    "label": "Google TV",
+    "summary": "Home"
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "schema_version": "tv-visible/v1",
+  "mode": "visible",
+  "captured_at": "2026-10-09T15:01:20",
+  "screen": {
+    "width": 1920,
+    "height": 1080
+  },
+  "focus": {
+    "status": "found",
+    "path": "0/0/0/0/0/0/0/1/0/2"
+  },
+  "page": {
+    "nodes": [
+      {
+        "path": "0/0/0/0/0/0/0/0",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1352,
+          50,
+          1848,
+          196
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus"
+        ],
+        "labels": [
+          "Fri, Oct 09",
+          "11:31 AM"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1716,
+          84,
+          1772,
+          140
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "accessibility_labels": [
+          "Open Settings"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/2",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1792,
+          84,
+          1848,
+          140
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "accessibility_labels": [
+          "Open profile selector"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/1/0/0",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "bounds": [
+          1352,
+          202,
+          1594,
+          310
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Screensaver"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/1/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1606,
+          202,
+          1848,
+          310
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Inputs"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/1/0/2",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1349,
+          321,
+          1597,
+          431
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": true,
+        "selected": true,
+        "labels": [
+          "Display"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/1/0/3",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1606,
+          322,
+          1848,
+          430
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Sound"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/1/0/4",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1352,
+          442,
+          1594,
+          550
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Wi-Fi"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/1/0/5",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1606,
+          442,
+          1848,
+          550
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Google Home"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/1/0/6",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1352,
+          562,
+          1594,
+          670
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Bluetooth"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/1/0/7",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1606,
+          562,
+          1848,
+          670
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Sleep timer"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/2",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1328,
+          736,
+          1872,
+          880
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "USB debugging connected",
+          "Tap to turn off USB debugging"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/3",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1328,
+          880,
+          1872,
+          1048
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Developer options enabled",
+          "Advanced system settings available"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/3",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1808,
+          986,
+          1848,
+          1026
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "accessibility_labels": [
+          "Help & feedback"
+        ]
+      }
+    ]
+  }
+}

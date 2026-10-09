@@ -1,0 +1,602 @@
+{
+  "schema_version": "tv-visible/v1",
+  "mode": "visible",
+  "captured_at": "2026-10-09T15:00:35",
+  "screen": {
+    "width": 1920,
+    "height": 1080
+  },
+  "focus": {
+    "status": "found",
+    "path": "0/0/0/0/0/0/0/0/1/1/0/0/1/0/0/1"
+  },
+  "page": {
+    "nodes": [
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/0/0/0",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          0,
+          325,
+          76,
+          576
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "accessibility_labels": [
+          "Spider-Man: Brand New Day. New to stream • Tom Holland stars. Four years later, an isolated hero confronts a physical change and a powerful new threat. Buy or rent now"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/0/0/1",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          116,
+          369,
+          1084,
+          576
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "labels": [
+          "Halloween Scare Fair"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/0/0/2",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1124,
+          379,
+          1920,
+          576
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "accessibility_labels": [
+          "Google TV Freeplay. Timecop [Broadcast Edit]. Now playing on the Gravitas Movies channel. Watch for free"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/1/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          116,
+          600,
+          302,
+          630
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Top picks for you"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/1/1/0/0",
+        "source": "a11y",
+        "class": "android.view.View",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          116,
+          655,
+          422,
+          827
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "labels": [
+          "Column 1"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/1/1/0/1",
+        "source": "a11y",
+        "class": "android.view.View",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          462,
+          655,
+          768,
+          827
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "accessibility_labels": [
+          "7 min left"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/1/1/0/2",
+        "source": "a11y",
+        "class": "android.view.View",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          808,
+          655,
+          1114,
+          827
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "labels": [
+          "Column 3"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/1/1/0/3",
+        "source": "a11y",
+        "class": "android.view.View",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1154,
+          655,
+          1460,
+          827
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "labels": [
+          "Column 4"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/1/1/0/4",
+        "source": "a11y",
+        "class": "android.view.View",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1500,
+          655,
+          1806,
+          827
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/1/1/0/5",
+        "source": "a11y",
+        "class": "android.view.View",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1846,
+          655,
+          1920,
+          827
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "labels": [
+          "Column 6"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/2/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          116,
+          851,
+          224,
+          881
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Your apps"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/2/1/0/0",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          116,
+          906,
+          268,
+          1058
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "accessibility_labels": [
+          "Netflix"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/2/1/0/1",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          298,
+          906,
+          450,
+          1058
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "accessibility_labels": [
+          "YouTube"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/2/1/0/2",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          480,
+          906,
+          632,
+          1058
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "accessibility_labels": [
+          "Disney+"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/2/1/0/3",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          662,
+          906,
+          814,
+          1058
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "accessibility_labels": [
+          "Google TV Freeplay"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/2/1/0/4",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          844,
+          906,
+          996,
+          1058
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "accessibility_labels": [
+          "Prime Video"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/2/1/0/5",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1026,
+          906,
+          1178,
+          1058
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "accessibility_labels": [
+          "HBO Max"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/2/1/0/6",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1208,
+          906,
+          1360,
+          1058
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "accessibility_labels": [
+          "Mercado Play"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/2/1/0/7",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1390,
+          906,
+          1542,
+          1058
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "accessibility_labels": [
+          "iQIYI"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/2/1/0/8",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1572,
+          906,
+          1724,
+          1058
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "accessibility_labels": [
+          "YouTube Music"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/0/0/0/0/1/0/2/1/0/9",
+        "source": "a11y",
+        "class": "android.view.ViewGroup",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1754,
+          906,
+          1906,
+          1058
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus",
+          "long_click"
+        ],
+        "accessibility_labels": [
+          "M Sign"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/1/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          116,
+          68,
+          196,
+          148
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "accessibility_labels": [
+          "Logged in as fasen, click to choose an account"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/1/0/0/1/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/top_nav_tab",
+        "bounds": [
+          228,
+          72,
+          436,
+          144
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Gemini"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/1/0/0/1/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/top_nav_tab",
+        "bounds": [
+          436,
+          72,
+          586,
+          144
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": true,
+        "labels": [
+          "Home"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/1/0/0/1/0/0/2",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/top_nav_tab",
+        "bounds": [
+          586,
+          72,
+          706,
+          144
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Live"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/1/0/0/1/0/0/3",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/top_nav_tab",
+        "bounds": [
+          706,
+          72,
+          844,
+          144
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Apps"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/1/1/0/0",
+        "source": "a11y",
+        "class": "android.widget.Button",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          888,
+          76,
+          952,
+          140
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "accessibility_labels": [
+          "Screensaver"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/1/1/0/1",
+        "source": "a11y",
+        "class": "android.widget.Button",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          968,
+          76,
+          1032,
+          140
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "1"
+        ]
+      },
+      {
+        "path": "0/0/0/0/0/0/0/0/1/1/2/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+        "bounds": [
+          1503,
+          85,
+          1602,
+          130
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "11:30"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "schema_version": "tv-visible/v1",
+  "mode": "visible",
+  "captured_at": "2026-10-09T15:05:27",
+  "screen": {
+    "width": 1920,
+    "height": 1080
+  },
+  "focus": {
+    "status": "found",
+    "path": "0/1/0/0/0/1/1/0/1/0/0"
+  },
+  "page": {
+    "nodes": [
+      {
+        "path": "0/1/0/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/program_guide_title",
+        "bounds": [
+          20,
+          28,
+          208,
+          71
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Program Guide"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/clock",
+        "bounds": [
+          1456,
+          10,
+          1920,
+          90
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "03:46:53 PM, Fri 12/Oct/2007"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/1/0/2/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/time",
+        "bounds": [
+          360,
+          98,
+          656,
+          178
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "3:30 PM"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/1/0/2/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/time",
+        "bounds": [
+          656,
+          98,
+          1040,
+          178
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "4:00 PM"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/1/0/2/2",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/time",
+        "bounds": [
+          1040,
+          98,
+          1424,
+          178
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "4:30 PM"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/1/0/2/3",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/time",
+        "bounds": [
+          1424,
+          98,
+          1808,
+          178
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "5:00 PM"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/1/0/2/4",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/time",
+        "bounds": [
+          1808,
+          98,
+          1920,
+          178
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "5:30 PM"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/1/1/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/channel_number",
+        "bounds": [
+          88,
+          178,
+          256,
+          306
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "800"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/1/1/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/channel_name",
+        "bounds": [
+          256,
+          178,
+          432,
+          566
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Dolby Labs Test Stream"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/1/1/0/1/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "bounds": [
+          464,
+          178,
+          1920,
+          306
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": true,
+        "labels": [
+          "No event information"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/1/1/0/1/1/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/title",
+        "bounds": [
+          496,
+          336,
+          761,
+          379
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "No event information"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/2/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/program_guide_previous_day",
+        "bounds": [
+          78,
+          1031,
+          222,
+          1069
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Previous Day"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/2/3",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/program_guide_next_day",
+        "bounds": [
+          330,
+          1031,
+          427,
+          1069
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Next Day"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/2/5",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/program_guide_add_favorite",
+        "bounds": [
+          535,
+          1031,
+          713,
+          1069
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Add to Favorites"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/2/7",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.tv:id/program_guide_remove_favorite",
+        "bounds": [
+          821,
+          1031,
+          1074,
+          1069
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Remove from Favorites"
+        ]
+      }
+    ]
+  }
+}

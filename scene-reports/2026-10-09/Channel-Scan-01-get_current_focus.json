@@ -1,0 +1,20 @@
+{
+  "status": "found",
+  "node": {
+    "class": "android.widget.LinearLayout",
+    "package": "com.realtek.slices",
+    "bounds": [
+      70,
+      423,
+      750,
+      554
+    ],
+    "bounds_kind": "screen_reading",
+    "source": "a11y",
+    "label": "Tuner Mode",
+    "summary": "Antenna",
+    "related_text": [
+      "Tuner Mode, Antenna"
+    ]
+  }
+}

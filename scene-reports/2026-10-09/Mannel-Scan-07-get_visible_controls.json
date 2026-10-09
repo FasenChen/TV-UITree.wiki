@@ -1,0 +1,212 @@
+{
+  "schema_version": "tv-visible/v1",
+  "mode": "visible",
+  "captured_at": "2026-10-09T15:10:20",
+  "screen": {
+    "width": 1920,
+    "height": 1080
+  },
+  "focus": {
+    "status": "found",
+    "path": "0/0/0/0/3/0/0/0"
+  },
+  "page": {
+    "nodes": [
+      {
+        "path": "0/0/0/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.dtv:id/tv_main_title",
+        "bounds": [
+          168,
+          39,
+          343,
+          80
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Manual Tune"
+        ]
+      },
+      {
+        "path": "0/0/0/0/3/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.SeekBar",
+        "resource_id": "com.realtek.dtv:id/list_item",
+        "bounds": [
+          460,
+          162,
+          1460,
+          224
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": true,
+        "selected": true,
+        "labels": [
+          "Channel Number",
+          "21..."
+        ]
+      },
+      {
+        "path": "0/0/0/0/3/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.RelativeLayout",
+        "resource_id": "com.realtek.dtv:id/list_item",
+        "bounds": [
+          460,
+          224,
+          1460,
+          286
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Frequency(MHz)",
+          "474.000"
+        ]
+      },
+      {
+        "path": "0/0/0/0/3/0/0/2",
+        "source": "a11y",
+        "class": "android.widget.RelativeLayout",
+        "resource_id": "com.realtek.dtv:id/list_item",
+        "bounds": [
+          460,
+          286,
+          1460,
+          348
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "BandWidth(M)",
+          "8"
+        ]
+      },
+      {
+        "path": "0/0/0/0/3/0/1",
+        "source": "a11y",
+        "class": "android.widget.Button",
+        "resource_id": "com.realtek.dtv:id/btn_start_scan",
+        "bounds": [
+          810,
+          408,
+          1110,
+          458
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "labels": [
+          "Start Scan"
+        ]
+      },
+      {
+        "path": "0/0/0/0/3/0/2/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "bounds": [
+          460,
+          518,
+          710,
+          556
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Signal Level"
+        ]
+      },
+      {
+        "path": "0/0/0/0/3/0/2/1",
+        "source": "a11y",
+        "class": "android.widget.ProgressBar",
+        "resource_id": "com.realtek.dtv:id/pb_signal_level",
+        "bounds": [
+          710,
+          527,
+          1335,
+          547
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "100.0"
+        ]
+      },
+      {
+        "path": "0/0/0/0/3/0/2/2",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.dtv:id/tv_signal_level",
+        "bounds": [
+          1335,
+          518,
+          1460,
+          556
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "100"
+        ]
+      },
+      {
+        "path": "0/0/0/0/3/0/3/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "bounds": [
+          460,
+          580,
+          710,
+          618
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "Signal Quality"
+        ]
+      },
+      {
+        "path": "0/0/0/0/3/0/3/1",
+        "source": "a11y",
+        "class": "android.widget.ProgressBar",
+        "resource_id": "com.realtek.dtv:id/pb_signal_quality",
+        "bounds": [
+          710,
+          589,
+          1335,
+          609
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "100.0"
+        ]
+      },
+      {
+        "path": "0/0/0/0/3/0/3/2",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "resource_id": "com.realtek.dtv:id/tv_signal_quality",
+        "bounds": [
+          1335,
+          580,
+          1460,
+          618
+        ],
+        "bounds_kind": "screen_reading",
+        "labels": [
+          "100"
+        ]
+      }
+    ]
+  }
+}

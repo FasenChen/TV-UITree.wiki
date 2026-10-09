@@ -1,0 +1,1070 @@
+{
+  "schema_version": "tv-observation/v1",
+  "mode": "observe",
+  "captured_at": "2026-10-09T15:09:56",
+  "device": {
+    "ro.product.manufacturer": "MK",
+    "ro.product.model": "R14G",
+    "ro.product.device": "R14G",
+    "ro.build.version.release": "16",
+    "ro.build.version.sdk": "36",
+    "ro.build.version.incremental": "26051814",
+    "ro.product.cpu.abilist": "armeabi-v7a,armeabi",
+    "ro.build.type": "userdebug"
+  },
+  "screen": {
+    "width": 1920,
+    "height": 1080,
+    "physical": [
+      3840,
+      2160
+    ],
+    "override": [
+      1920,
+      1080
+    ],
+    "density": 320
+  },
+  "window": {
+    "mCurrentFocus": "Window{7d65f1f u0 com.realtek.dtv/com.realtek.dtv.digitalsetup.DigitalChannelSetupActivity}",
+    "mFocusedApp": "ActivityRecord{148747816 u0 com.realtek.dtv/.digitalsetup.DigitalChannelSetupActivity t179}",
+    "component": "com.realtek.dtv/com.realtek.dtv.digitalsetup.DigitalChannelSetupActivity"
+  },
+  "page": {
+    "package": "com.google.android.apps.tv.launcherx",
+    "node_count": 41,
+    "summary_node_count": 33,
+    "summary_truncated": false,
+    "nodes": [
+      {
+        "path": "0/0/0",
+        "source": "a11y",
+        "class": "android.widget.FrameLayout",
+        "resource_id": "android:id/content",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 1
+      },
+      {
+        "path": "0/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.dtv:id/ll_title",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          60,
+          10,
+          343,
+          110
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/0/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Manual Tune"
+        ],
+        "resource_id": "com.realtek.dtv:id/tv_main_title",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          168,
+          39,
+          343,
+          80
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/1",
+        "source": "a11y",
+        "class": "android.view.View",
+        "resource_id": "com.realtek.dtv:id/divider",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          0,
+          120,
+          1920,
+          122
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/3",
+        "source": "a11y",
+        "class": "android.widget.FrameLayout",
+        "resource_id": "com.realtek.dtv:id/fl_content",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          460,
+          162,
+          1460,
+          1080
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 1
+      },
+      {
+        "path": "0/0/0/0/3/0/0",
+        "source": "a11y",
+        "class": "android.widget.GridView",
+        "resource_id": "com.realtek.dtv:id/lv_list",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          460,
+          162,
+          1460,
+          348
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus",
+          "scroll"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/0/0/3/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.SeekBar",
+        "resource_id": "com.realtek.dtv:id/list_item",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          460,
+          162,
+          1460,
+          224
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": true,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/0/0/3/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.RelativeLayout",
+        "resource_id": "com.realtek.dtv:id/rl_content",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          460,
+          174,
+          1460,
+          212
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/0/0/3/0/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Channel Number"
+        ],
+        "resource_id": "com.realtek.dtv:id/tv_title",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          480,
+          174,
+          688,
+          212
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/3/0/0/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.dtv:id/option",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          1328,
+          174,
+          1460,
+          212
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/0/0/3/0/0/0/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.realtek.dtv:id/ic_left",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          1328,
+          178,
+          1348,
+          208
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/3/0/0/0/0/1/1",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "21..."
+        ],
+        "resource_id": "com.realtek.dtv:id/tv_value",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          1368,
+          174,
+          1400,
+          212
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/3/0/0/0/0/1/2",
+        "source": "a11y",
+        "class": "android.widget.ImageView",
+        "resource_id": "com.realtek.dtv:id/ic_right",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          1420,
+          178,
+          1440,
+          208
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/3/0/0/0/1",
+        "source": "a11y",
+        "class": "android.view.View",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          460,
+          222,
+          1460,
+          224
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/3/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.RelativeLayout",
+        "resource_id": "com.realtek.dtv:id/list_item",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          460,
+          224,
+          1460,
+          286
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/0/0/3/0/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.RelativeLayout",
+        "resource_id": "com.realtek.dtv:id/rl_content",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          460,
+          236,
+          1460,
+          274
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/0/0/3/0/0/1/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Frequency(MHz)"
+        ],
+        "resource_id": "com.realtek.dtv:id/tv_title",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          480,
+          236,
+          686,
+          274
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/3/0/0/1/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.dtv:id/option",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          1337,
+          236,
+          1460,
+          274
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 1
+      },
+      {
+        "path": "0/0/0/0/3/0/0/1/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "474.000"
+        ],
+        "resource_id": "com.realtek.dtv:id/tv_value",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          1337,
+          236,
+          1440,
+          274
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/3/0/0/2",
+        "source": "a11y",
+        "class": "android.widget.RelativeLayout",
+        "resource_id": "com.realtek.dtv:id/list_item",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          460,
+          286,
+          1460,
+          348
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/0/0/3/0/0/2/0",
+        "source": "a11y",
+        "class": "android.widget.RelativeLayout",
+        "resource_id": "com.realtek.dtv:id/rl_content",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          460,
+          298,
+          1460,
+          336
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      },
+      {
+        "path": "0/0/0/0/3/0/0/2/0/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "BandWidth(M)"
+        ],
+        "resource_id": "com.realtek.dtv:id/tv_title",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          480,
+          298,
+          659,
+          336
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/3/0/0/2/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.dtv:id/option",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          1424,
+          298,
+          1460,
+          336
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 1
+      },
+      {
+        "path": "0/0/0/0/3/0/0/2/0/1/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "8"
+        ],
+        "resource_id": "com.realtek.dtv:id/tv_value",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          1424,
+          298,
+          1440,
+          336
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/3/0/1",
+        "source": "a11y",
+        "class": "android.widget.Button",
+        "labels": [
+          "Start Scan"
+        ],
+        "resource_id": "com.realtek.dtv:id/btn_start_scan",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          810,
+          408,
+          1110,
+          458
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/3/0/2",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.dtv:id/ll_signal_level",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          460,
+          518,
+          1460,
+          556
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/0/0/3/0/2/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Signal Level"
+        ],
+        "package": "com.realtek.dtv",
+        "bounds": [
+          460,
+          518,
+          710,
+          556
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/3/0/2/1",
+        "source": "a11y",
+        "class": "android.widget.ProgressBar",
+        "labels": [
+          "100.0"
+        ],
+        "resource_id": "com.realtek.dtv:id/pb_signal_level",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          710,
+          527,
+          1335,
+          547
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/3/0/2/2",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "100"
+        ],
+        "resource_id": "com.realtek.dtv:id/tv_signal_level",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          1335,
+          518,
+          1460,
+          556
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/3/0/3",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.dtv:id/ll_signal_quality",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          460,
+          580,
+          1460,
+          618
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 3
+      },
+      {
+        "path": "0/0/0/0/3/0/3/0",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "Signal Quality"
+        ],
+        "package": "com.realtek.dtv",
+        "bounds": [
+          460,
+          580,
+          710,
+          618
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/3/0/3/1",
+        "source": "a11y",
+        "class": "android.widget.ProgressBar",
+        "labels": [
+          "100.0"
+        ],
+        "resource_id": "com.realtek.dtv:id/pb_signal_quality",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          710,
+          589,
+          1335,
+          609
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      },
+      {
+        "path": "0/0/0/0/3/0/3/2",
+        "source": "a11y",
+        "class": "android.widget.TextView",
+        "labels": [
+          "100"
+        ],
+        "resource_id": "com.realtek.dtv:id/tv_signal_quality",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          1335,
+          580,
+          1460,
+          618
+        ],
+        "bounds_kind": "screen_reading",
+        "focused": false,
+        "selected": false,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true
+      }
+    ]
+  },
+  "focus": {
+    "status": "found",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "path": "0/0/0/0/3/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.SeekBar",
+        "resource_id": "com.realtek.dtv:id/list_item",
+        "package": "com.realtek.dtv",
+        "bounds": [
+          460,
+          162,
+          1460,
+          224
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "click",
+          "focus"
+        ],
+        "focused": true,
+        "selected": true,
+        "checked": false,
+        "enabled": true,
+        "visible_to_user": true,
+        "children_count": 2
+      }
+    ],
+    "node": {
+      "path": "0/0/0/0/3/0/0/0",
+      "source": "a11y",
+      "class": "android.widget.SeekBar",
+      "resource_id": "com.realtek.dtv:id/list_item",
+      "package": "com.realtek.dtv",
+      "bounds": [
+        460,
+        162,
+        1460,
+        224
+      ],
+      "bounds_kind": "screen_reading",
+      "actions": [
+        "click",
+        "focus"
+      ],
+      "focused": true,
+      "selected": true,
+      "checked": false,
+      "enabled": true,
+      "visible_to_user": true,
+      "children_count": 2
+    },
+    "context": {
+      "ancestors": [
+        {
+          "path": "0",
+          "source": "a11y",
+          "class": "android.widget.FrameLayout",
+          "package": "com.realtek.dtv",
+          "bounds": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 1
+        },
+        {
+          "path": "0/0",
+          "source": "a11y",
+          "class": "android.widget.LinearLayout",
+          "package": "com.realtek.dtv",
+          "bounds": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 1
+        },
+        {
+          "path": "0/0/0",
+          "source": "a11y",
+          "class": "android.widget.FrameLayout",
+          "resource_id": "android:id/content",
+          "package": "com.realtek.dtv",
+          "bounds": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 1
+        },
+        {
+          "path": "0/0/0/0",
+          "source": "a11y",
+          "class": "android.widget.RelativeLayout",
+          "package": "com.realtek.dtv",
+          "bounds": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 4
+        },
+        {
+          "path": "0/0/0/0/3",
+          "source": "a11y",
+          "class": "android.widget.FrameLayout",
+          "resource_id": "com.realtek.dtv:id/fl_content",
+          "package": "com.realtek.dtv",
+          "bounds": [
+            460,
+            162,
+            1460,
+            1080
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 1
+        },
+        {
+          "path": "0/0/0/0/3/0",
+          "source": "a11y",
+          "class": "android.widget.RelativeLayout",
+          "package": "com.realtek.dtv",
+          "bounds": [
+            460,
+            162,
+            1460,
+            1080
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 4
+        },
+        {
+          "path": "0/0/0/0/3/0/0",
+          "source": "a11y",
+          "class": "android.widget.GridView",
+          "resource_id": "com.realtek.dtv:id/lv_list",
+          "package": "com.realtek.dtv",
+          "bounds": [
+            460,
+            162,
+            1460,
+            348
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "focus",
+            "scroll"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 3
+        }
+      ],
+      "siblings": [
+        {
+          "path": "0/0/0/0/3/0/0/1",
+          "source": "a11y",
+          "class": "android.widget.RelativeLayout",
+          "resource_id": "com.realtek.dtv:id/list_item",
+          "package": "com.realtek.dtv",
+          "bounds": [
+            460,
+            224,
+            1460,
+            286
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "click",
+            "focus"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 2
+        },
+        {
+          "path": "0/0/0/0/3/0/0/2",
+          "source": "a11y",
+          "class": "android.widget.RelativeLayout",
+          "resource_id": "com.realtek.dtv:id/list_item",
+          "package": "com.realtek.dtv",
+          "bounds": [
+            460,
+            286,
+            1460,
+            348
+          ],
+          "bounds_kind": "screen_reading",
+          "actions": [
+            "click",
+            "focus"
+          ],
+          "focused": false,
+          "selected": false,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 2
+        }
+      ],
+      "children": [
+        {
+          "path": "0/0/0/0/3/0/0/0/0",
+          "source": "a11y",
+          "class": "android.widget.RelativeLayout",
+          "resource_id": "com.realtek.dtv:id/rl_content",
+          "package": "com.realtek.dtv",
+          "bounds": [
+            460,
+            174,
+            1460,
+            212
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": true,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true,
+          "children_count": 2
+        },
+        {
+          "path": "0/0/0/0/3/0/0/0/1",
+          "source": "a11y",
+          "class": "android.view.View",
+          "package": "com.realtek.dtv",
+          "bounds": [
+            460,
+            222,
+            1460,
+            224
+          ],
+          "bounds_kind": "screen_reading",
+          "focused": false,
+          "selected": true,
+          "checked": false,
+          "enabled": true,
+          "visible_to_user": true
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "align_rules": {
+      "R0": "两侧各唯一根 → 同一窗口根",
+      "R1": "pred_visible_rect(view)==a11y bounds 且 res-id/class 谓词成立且双向候选唯一",
+      "R2": "两侧各自唯一 focused 且 class 谓词成立",
+      "R3": "父已配对时 a11y 子序列到 view 子序列的保序全注入解唯一才采用",
+      "predicate_resid": "view 侧 app:id/X 归一化为 <段包名>:id/X 后字符串相等（同为 None 也算）",
+      "predicate_class": "view 类名为框架类时要求与 a11y 类名完全相等；自定义类不要求（会被 a11y 替换）"
+    },
+    "align_stats": {
+      "a11y_nodes": 41,
+      "view_nodes": 276,
+      "paired": 0,
+      "by_reason": {},
+      "geom_exact": 0,
+      "geom_clip": 0,
+      "geom_drift": 0,
+      "geom_na": 0,
+      "class_substituted": 0,
+      "a11y_unpaired": 41,
+      "view_unpaired": 276,
+      "dumpsys_only_inserted": 0,
+      "unexplained_visible_not_in_a11y": [],
+      "seq_refused": [],
+      "align_skipped": "a11y 根节点自报 package=com.realtek.dtv，与选中的 dumpsys 段 package=com.google.android.apps.tv.launcherx 不一致；两棵树不是同一个窗口，**不做任何配对**。",
+      "window_note": "前台窗口「com.realtek.dtv/com.realtek.dtv.digitalsetup.DigitalChannelSetupActivity」不在 dump 的 ACTIVITY 段里——它可能是对话框/输入法/壁纸等独立窗口，`dumpsys activity top` 不输出这类窗口的 View 树。下面用的是回退段，不一定是当前画面。可用段: .home.HomeActivity"
+    },
+    "source_consistency": {
+      "dumpsys_taken_twice": true,
+      "drift": false,
+      "detail": null,
+      "note": "两次 dumpsys 的 View 层次行一致（单调时钟字段已排除，不参与比较）"
+    },
+    "segment_match_note": "前台窗口「com.realtek.dtv/com.realtek.dtv.digitalsetup.DigitalChannelSetupActivity」不在 dump 的 ACTIVITY 段里——它可能是对话框/输入法/壁纸等独立窗口，`dumpsys activity top` 不输出这类窗口的 View 树。下面用的是回退段，不一定是当前画面。可用段: .home.HomeActivity"
+  },
+  "warnings": [
+    "a11y 根节点自报 package=com.realtek.dtv，与选中的 dumpsys 段 package=com.google.android.apps.tv.launcherx 不一致；两棵树不是同一个窗口，**不做任何配对**。",
+    "前台窗口「com.realtek.dtv/com.realtek.dtv.digitalsetup.DigitalChannelSetupActivity」不在 dump 的 ACTIVITY 段里——它可能是对话框/输入法/壁纸等独立窗口，`dumpsys activity top` 不输出这类窗口的 View 树。下面用的是回退段，不一定是当前画面。可用段: .home.HomeActivity"
+  ],
+  "full_tree_available": true
+}

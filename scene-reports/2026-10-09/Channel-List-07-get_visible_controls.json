@@ -1,0 +1,210 @@
+{
+  "schema_version": "tv-visible/v1",
+  "mode": "visible",
+  "captured_at": "2026-10-09T15:03:38",
+  "screen": {
+    "width": 1920,
+    "height": 1080
+  },
+  "focus": {
+    "status": "found",
+    "path": "0/1/0/1/0/0/0/0"
+  },
+  "page": {
+    "nodes": [
+      {
+        "path": "0/1/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.tv:id/input_item",
+        "bounds": [
+          0,
+          140,
+          300,
+          200
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus"
+        ],
+        "labels": [
+          "ATV"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/1",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.tv:id/input_item",
+        "bounds": [
+          0,
+          240,
+          300,
+          300
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus"
+        ],
+        "labels": [
+          "Cable"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/2",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.tv:id/input_item",
+        "bounds": [
+          0,
+          340,
+          300,
+          400
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus"
+        ],
+        "labels": [
+          "Antenna"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/3",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.tv:id/input_item",
+        "bounds": [
+          0,
+          440,
+          300,
+          500
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus"
+        ],
+        "labels": [
+          "Satellite"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/4",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.tv:id/input_item",
+        "bounds": [
+          0,
+          540,
+          300,
+          600
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus"
+        ],
+        "labels": [
+          "Favorites 1"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/5",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.tv:id/input_item",
+        "bounds": [
+          0,
+          640,
+          300,
+          700
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus"
+        ],
+        "labels": [
+          "Favorites 2"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/6",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.tv:id/input_item",
+        "bounds": [
+          0,
+          740,
+          300,
+          800
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus"
+        ],
+        "labels": [
+          "Favorites 3"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/7",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.tv:id/input_item",
+        "bounds": [
+          0,
+          840,
+          300,
+          900
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus"
+        ],
+        "labels": [
+          "Favorites 4"
+        ]
+      },
+      {
+        "path": "0/1/0/0/0/8",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.tv:id/input_item",
+        "bounds": [
+          0,
+          940,
+          300,
+          1000
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus"
+        ],
+        "labels": [
+          "Hide Channels"
+        ]
+      },
+      {
+        "path": "0/1/0/1/0/0/0/0",
+        "source": "a11y",
+        "class": "android.widget.LinearLayout",
+        "resource_id": "com.realtek.tv:id/channel_list_item",
+        "bounds": [
+          300,
+          100,
+          700,
+          200
+        ],
+        "bounds_kind": "screen_reading",
+        "actions": [
+          "focus"
+        ],
+        "focused": true,
+        "labels": [
+          "800",
+          "D",
+          "Dolby Labs Test Stream"
+        ]
+      }
+    ]
+  }
+}

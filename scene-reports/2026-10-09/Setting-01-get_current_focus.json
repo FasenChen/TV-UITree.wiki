@@ -1,0 +1,17 @@
+{
+  "status": "found",
+  "node": {
+    "class": "android.widget.LinearLayout",
+    "package": "com.android.tv.settings",
+    "bounds": [
+      90,
+      327,
+      822,
+      465
+    ],
+    "bounds_kind": "screen_reading",
+    "source": "a11y",
+    "label": "Channels & Inputs",
+    "summary": "Channels, external inputs"
+  }
+}

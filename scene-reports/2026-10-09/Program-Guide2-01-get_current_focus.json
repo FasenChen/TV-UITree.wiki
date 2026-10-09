@@ -1,0 +1,16 @@
+{
+  "status": "found",
+  "node": {
+    "class": "android.widget.TextView",
+    "package": "com.realtek.tv",
+    "bounds": [
+      464,
+      178,
+      1920,
+      306
+    ],
+    "bounds_kind": "screen_reading",
+    "source": "a11y",
+    "label": "No event information"
+  }
+}

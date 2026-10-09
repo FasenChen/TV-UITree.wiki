@@ -1,0 +1,21 @@
+{
+  "status": "found",
+  "node": {
+    "class": "android.widget.Button",
+    "resource_id": "com.google.android.apps.tv.launcherx:id/0_resource_name_obfuscated",
+    "package": "com.google.android.apps.tv.launcherx",
+    "bounds": [
+      968,
+      76,
+      1032,
+      140
+    ],
+    "bounds_kind": "screen_reading",
+    "source": "a11y",
+    "label": "There are new notifications, click to view",
+    "related_text": [
+      "1",
+      "Quick Settings"
+    ]
+  }
+}

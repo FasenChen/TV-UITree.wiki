@@ -1,0 +1,17 @@
+{
+  "status": "found",
+  "node": {
+    "class": "android.widget.TextView",
+    "resource_id": "com.realtek.tv:id/program_genre_item_text",
+    "package": "com.realtek.tv",
+    "bounds": [
+      107,
+      286,
+      460,
+      382
+    ],
+    "bounds_kind": "screen_reading",
+    "source": "a11y",
+    "label": "All channels"
+  }
+}

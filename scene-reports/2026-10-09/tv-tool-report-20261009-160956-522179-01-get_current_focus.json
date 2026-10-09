@@ -1,0 +1,17 @@
+{
+  "status": "found",
+  "node": {
+    "class": "android.widget.LinearLayout",
+    "resource_id": "com.google.android.apps.tv.launcherx:id/top_nav_tab",
+    "package": "com.google.android.apps.tv.launcherx",
+    "bounds": [
+      436,
+      72,
+      586,
+      144
+    ],
+    "bounds_kind": "screen_reading",
+    "source": "a11y",
+    "label": "Home"
+  }
+}
