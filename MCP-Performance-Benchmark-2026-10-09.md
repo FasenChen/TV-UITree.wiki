@@ -8,21 +8,23 @@
 
 ## 图表解读
 
+点击图表可查看高清大图。原始统计表保留在下方，便于核对具体数值。
+
 ### 常见等待时间与较慢调用
 
-![USB 与网络 ADB 的 p50 和 p90 耗时对比](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/latency-p50-p90.png)
+[![USB 与网络 ADB 的 p50 和 p90 耗时对比](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/latency-p50-p90.png)](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/latency-p50-p90.png)
 
 条形长度和旁边数字表示 p50（中位数），空心菱形表示 p90（90% 的正式样本不超过该耗时）。横轴统一为秒，从零开始。仅无障碍读取通常约 1 秒，双源读取约 11 秒；本次两种连接方式的中位数相近。图表反映本次现场数据，仍受前后像素指纹变化和先后测试顺序的限制。
 
 ### 耗时主要花在哪个阶段
 
-![客户端平均耗时的阶段拆分](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/stage-means.png)
+[![客户端平均耗时的阶段拆分](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/stage-means.png)](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/stage-means.png)
 
 每项上条为 USB，下条为网络。这里使用平均值做堆叠，各段相加得到完整调用平均耗时；它与上一图的中位数是不同统计口径。蓝色树采集是双源读取的主要耗时，绿色 PNG 截图是截图工具的主要耗时。“响应及其余”包含未分阶段计时及客户端完整响应与服务端计时的差额，不能当作纯网络或纯 MCP 协议耗时。
 
 ### 双源读取的逐轮变化
 
-![双源完整树与屏幕摘要的 30 轮客户端耗时](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/dual-source-rounds.png)
+[![双源完整树与屏幕摘要的 30 轮客户端耗时](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/dual-source-rounds.png)](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/dual-source-rounds.png)
 
 每个点是一条正式样本，没有删去慢调用。完整树达到 10 秒的样本为 USB 25/30、网络 29/30；屏幕摘要为 USB 23/30、网络 29/30。这解释了两组双源读取的中位数都约为 11 秒，而 USB 组均值更低。USB 组先测、网络组后测；相同轮号仅是各组内部编号，不代表同时调用，曲线不能据此判定差异由连接方式造成。
 
