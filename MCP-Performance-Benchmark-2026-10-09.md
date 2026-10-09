@@ -18,9 +18,13 @@
 
 ### 耗时主要花在哪个阶段
 
-[![客户端平均耗时的阶段拆分](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/stage-means-22f939c3.png)](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/stage-means-22f939c3.png)
+[![USB ADB 各阶段平均耗时及占比](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/stage-usb-ac496385.png)](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/stage-usb-ac496385.png)
 
-每项上条为 USB，下条为网络。这里使用平均值做堆叠，各段相加得到完整调用平均耗时；它与上一图的中位数是不同统计口径。蓝色树采集是双源读取的主要耗时，绿色 PNG 截图是截图工具的主要耗时。“响应及其余”包含未分阶段计时及客户端完整响应与服务端计时的差额，不能当作纯网络或纯 MCP 协议耗时。
+[![网络 ADB 各阶段平均耗时及占比](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/stage-network-9b661fb4.png)](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/stage-network-9b661fb4.png)
+
+每格粗体数字是该阶段平均耗时（毫秒），下面的小字是“阶段平均耗时 ÷ 客户端平均总耗时”的百分比，颜色越深表示占比越高。每行左侧给出完整调用平均总耗时。七个已计时阶段分别列出，没有合并摘要、编码或保存；“—”表示该工具没有此阶段。
+
+例如 USB 焦点截图中，PNG 截图平均占用 3224.5 毫秒（69.2%），树采集占用 1070.3 毫秒（23.0%），焦点标注占用 211.1 毫秒（4.5%）；编码约 4.8 毫秒，保存约 1.7 毫秒。小耗时阶段仍直接显示数值，便于比较。“响应及其他”包含未分阶段计时及客户端响应差额，不能当作纯网络或纯 MCP 协议耗时。这里采用平均值，口径与上一图的中位数不同。
 
 ### 双源读取的逐轮变化
 
