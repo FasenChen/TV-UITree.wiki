@@ -44,7 +44,18 @@
 
 ## 客户端耗时
 
-单位为毫秒，格式为“均值 / p50 / p90 / p99”。p99 使用最近秩法；每项只有 30 个正式样本，因此 p99 等于最大值，只能作为本次观测值。
+以下两张图将每项调用的平均值、p50、p90 和 p99 分开展示，单位为秒，数字保留两位小数。两图使用相同颜色刻度，颜色越深表示客户端等待越久；点击可查看高清大图。
+
+[![USB ADB 客户端耗时：平均值及分位数](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/client-usb-0bc591f3.png)](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/client-usb-0bc591f3.png)
+
+[![网络 ADB 客户端耗时：平均值及分位数](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/client-network-b3ccc71d.png)](https://raw.githubusercontent.com/wiki/FasenChen/TV-UITree/images/2026-10-09-mcp-performance/client-network-b3ccc71d.png)
+
+p50 是中位数，p90 表示 90% 的正式样本不超过该耗时。p99 使用最近秩法；每项只有 30 个正式样本，因此 p99 等于本次最大值，不能据此估计长期尾部延迟。两组按先后顺序测试，且前后像素指纹变化，不能将图中差异直接归因于连接方式。
+
+<details>
+<summary>展开精确数值表（毫秒）</summary>
+
+单位为毫秒，格式为“均值 / p50 / p90 / p99”。
 
 | 待测项 | USB ADB（mean / p50 / p90 / p99） | 网络 ADB（mean / p50 / p90 / p99） | 成功率 |
 |---|---:|---:|---:|
@@ -56,6 +67,9 @@
 | 当前焦点 | 1134.4 / 1085.0 / 1211.7 / 1724.3 | 1175.1 / 1168.5 / 1222.1 / 1284.8 | 两组均 30/30 |
 | 焦点截图 | 4660.2 / 4937.0 / 5751.1 / 5985.3 | 5210.1 / 5252.9 / 6200.4 / 6644.2 | 两组均 30/30 |
 | 直接截图 | 3396.5 / 3534.7 / 4419.3 / 4576.7 | 3538.5 / 3771.5 / 4656.7 / 4791.0 | 两组均 30/30 |
+
+</details>
+
 
 `client_ms` 从 MCP 客户端发起调用计至完整响应返回；直接截图则从连接检查计至 PNG 返回。客户端耗时不是纯 ADB 传输时间。
 
